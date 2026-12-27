@@ -1,0 +1,29 @@
+DML1
+FINGERPRINT
+{
+ NAME -8 "Creature"
+ NAME -7 "physical"
+ NAME -458 "Hammers"
+ NAME -1842 "Crate"
+ NAME -1380 "rock"
+ NAME -44 "Bottle"
+}
+#script "Squirrel"
+CreateArch "MetaProperty" "M-VIPImpactObjectProbe"
+{
+ +ObjProp "Scripts"
+ {
+  "Script 0" "VIPImpactObjectProbe"
+  "Don't Inherit" FALSE
+ }
+}
++MetaProp "physical" "M-VIPImpactObjectProbe"
+CreateArch "MetaProperty" "M-VIPImpactVictimProbe"
+{
+ +ObjProp "Scripts"
+ {
+  "Script 0" "VIPImpactVictimProbe"
+  "Don't Inherit" FALSE
+ }
+}
++MetaProp "Creature" "M-VIPImpactVictimProbe"
